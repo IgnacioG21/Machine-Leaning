@@ -1,0 +1,4 @@
+﻿Imagen,Modelo,Categoría,Confianza (%),Latencia (ms),Tamaño (MiB),Categoría real
+ejemplo_3.png,Inicial,Perro,27.282869815826416,123.58190000031755,0.13660621643066406,No indicada
+ejemplo_3.png,Mejorado,Perro,40.023550391197205,85.54290000029141,3.6046342849731445,No indicada
+ejemplo_3.png,Optimizado,Perro,40.11053740978241,1.1938999996345956,0.5912437438964844,No indicada

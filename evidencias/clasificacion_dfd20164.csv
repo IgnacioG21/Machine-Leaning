@@ -1,0 +1,4 @@
+﻿Imagen,Modelo,Categoría,Confianza (%),Latencia (ms),Tamaño (MiB),Categoría real
+ejemplo_1.png,Inicial,Barco,34.255450963974,72.80730000002222,0.13660621643066406,Automóvil
+ejemplo_1.png,Mejorado,Automóvil,100.0,65.07609999971464,3.6046342849731445,Automóvil
+ejemplo_1.png,Optimizado,Automóvil,100.0,0.777600000219536,0.5912437438964844,Automóvil
