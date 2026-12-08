@@ -1,0 +1,7 @@
+Imagen,Categoría real,Modelo,indice,categoria,confianza,latencia_ms
+16,Gato,Inicial,5,Perro,0.27282869815826416,8.781089000194697
+16,Gato,Mejorado,5,Perro,0.40023568272590637,30.154873999890697
+16,Gato,Optimizado,5,Perro,0.4011053740978241,1.8496580000828544
+2,Automóvil,Inicial,8,Barco,0.34255486726760864,6.804081999916889
+2,Automóvil,Mejorado,1,Automóvil,1.0,32.205063999981576
+2,Automóvil,Optimizado,1,Automóvil,1.0,1.8732600001385435

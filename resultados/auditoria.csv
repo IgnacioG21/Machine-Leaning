@@ -1,0 +1,18 @@
+Indicador,Evidencia,Estado técnico
+4.1.1.1,Modelo inicial,True
+4.1.1.2,Diagnóstico inicial,True
+4.1.1.3,Tres experimentos y métricas,True
+4.1.1.4,Mejora y curvas,True
+4.1.1.5,Optimización aplicada,True
+4.1.1.6,Comparación final,True
+4.1.2.1,Arquitectura y recursos (propuesta),Revisar
+4.1.2.2,Plan de acción (propuesta),Confirmar
+4.1.2.3,"Riesgos, pruebas y mantenimiento (propuesta)",Revisar
+4.1.3.1,Repositorio y aportes,False
+4.1.3.2,pytest local,True
+4.1.3.3,CI remoto,False
+4.1.4.1,Interfaz,False
+4.1.4.2,Motor preparado; integración en interfaz pendiente,False
+4.1.4.3,Evidencia de interfaz,False
+4.1.4.4,Aplicación funcional,False
+4.1.4.5,Informe y entrega,False

@@ -1,0 +1,21 @@
+{
+  "python": "3.13.16",
+  "tensorflow": "2.21.0",
+  "keras": "3.15.1",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "cpu": "Model name:                              Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "ram": "               total        used        free      shared  buff/cache   available\nMem:            12Gi       4.2Gi       4.5Gi        20Mi       4.3Gi       8.5Gi\nSwap:             0B          0B          0B",
+  "gpu": "[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]",
+  "hilos_tf_intra": 2,
+  "hilos_tf_inter": 2,
+  "hilos_tflite": 2,
+  "batch_latencia": 1,
+  "calentamientos": 10,
+  "repeticiones": 100,
+  "ram_proceso_medida": false,
+  "semilla": 42,
+  "determinismo_estricto": false,
+  "modo": "entrenar"
+}

@@ -1,0 +1,2 @@
+Modelo,Conjunto,Imágenes evaluadas,Accuracy,Loss,Precision macro,Recall macro,F1 macro,Parámetros,Tamaño (MiB),Latencia media (ms),Latencia mediana (ms),Latencia P95 (ms),Predicciones/segundo
+Modelo inicial,Validación,10000,0.2835,1.9743643999099731,0.2913392966819427,0.2835,0.25427226475218573,29210,0.13660621643066406,4.937965869999061,4.901553000024705,5.400599799997963,202.51253781958403

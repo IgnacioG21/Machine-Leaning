@@ -1,0 +1,8 @@
+{
+  "semilla": 42,
+  "sha256": {
+    "train": "599cc9763ea6a64c936e3cb3d1bf8c75d2d1d567dc65be037d8416c06acd222a",
+    "val": "737332268106d06684296ecbb738460753b8cfa0322c16d2e79b0434812dc52b",
+    "test": "f1df8ce86d2ad1a7135f50f1daff12fcb84b1890deeef1f385a320ea5e26960c"
+  }
+}

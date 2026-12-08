@@ -1,0 +1,49 @@
+{
+  "accuracy_inicial_validacion": 0.2835,
+  "f1_inicial_validacion": 0.25427226475218573,
+  "modelo_mejorado": {
+    "modo": "entrenar",
+    "modelo": "modelo_experimento_3",
+    "accuracy_validacion": 0.8653,
+    "f1_validacion": 0.8639787666573693,
+    "hash_mejorado": "adba4d7914fe0ae3fd775c26269cc9314d6b99ae90f89165f2b9fa914bb8ebd9",
+    "hash_original": "0514638b2b18ee2953f94d4ee46b2ba73f97f5f04168b29a2c315d1e8e245f55",
+    "particion": {
+      "train": "599cc9763ea6a64c936e3cb3d1bf8c75d2d1d567dc65be037d8416c06acd222a",
+      "val": "737332268106d06684296ecbb738460753b8cfa0322c16d2e79b0434812dc52b",
+      "test": "f1df8ce86d2ad1a7135f50f1daff12fcb84b1890deeef1f385a320ea5e26960c"
+    }
+  },
+  "optimizacion": {
+    "tecnica": "float16",
+    "cumple_margen": true,
+    "margen_pp": 1.0,
+    "accuracy_validacion": 0.8652,
+    "f1_validacion": 0.8638839651498816,
+    "recomendacion_previa_test": "Optimizado",
+    "hash_original": "0514638b2b18ee2953f94d4ee46b2ba73f97f5f04168b29a2c315d1e8e245f55",
+    "hash_mejorado": "adba4d7914fe0ae3fd775c26269cc9314d6b99ae90f89165f2b9fa914bb8ebd9",
+    "hash_optimizado": "0259a45c98c0ba5b8c8022519ccf81a0d0e09b874fbac545cc0f7e2b57068521"
+  },
+  "impacto_test": {
+    "Cambio accuracy (pp)": -0.029999999999996696,
+    "Cambio F1 (pp)": -0.02962284614623778,
+    "Reducción tamaño (%)": 83.59767740208105,
+    "Reducción latencia (%)": 91.34105279187312,
+    "Factor velocidad": 11.548748086389155,
+    "Mejora predicciones/segundo (%)": 1054.8748086389155
+  },
+  "categorias_dificiles_inicial": [
+    "Gato",
+    "Pájaro",
+    "Automóvil"
+  ],
+  "categorias_dificiles_mejorado": [
+    "Gato",
+    "Perro",
+    "Pájaro"
+  ],
+  "pytest_local_ok": true,
+  "modo": "entrenar",
+  "limitacion": "No se midió RAM de proceso; no se ha ejecutado CI remoto ni interfaz."
+}

@@ -1,0 +1,13 @@
+{
+  "modo": "entrenar",
+  "modelo": "modelo_experimento_3",
+  "accuracy_validacion": 0.8653,
+  "f1_validacion": 0.8639787666573693,
+  "hash_mejorado": "adba4d7914fe0ae3fd775c26269cc9314d6b99ae90f89165f2b9fa914bb8ebd9",
+  "hash_original": "0514638b2b18ee2953f94d4ee46b2ba73f97f5f04168b29a2c315d1e8e245f55",
+  "particion": {
+    "train": "599cc9763ea6a64c936e3cb3d1bf8c75d2d1d567dc65be037d8416c06acd222a",
+    "val": "737332268106d06684296ecbb738460753b8cfa0322c16d2e79b0434812dc52b",
+    "test": "f1df8ce86d2ad1a7135f50f1daff12fcb84b1890deeef1f385a320ea5e26960c"
+  }
+}
